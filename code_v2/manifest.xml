@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp
+  xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+  xsi:type="TaskPaneApp">
+
+  <!-- CHANGE THIS ID ONLY IF YOU WANT -->
+  <Id>c495822f-cbcc-454a-8fe1-5a8ab0264834</Id>
+
+  <Version>1.0.0.0</Version>
+  <ProviderName>Doco</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+
+  <DisplayName DefaultValue="Doco Challenge"/>
+  <Description DefaultValue="Redact sensitive information from Word documents."/>
+
+  <IconUrl DefaultValue="https://127.0.0.1:3000/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://127.0.0.1:3000/assets/icon-64.png"/>
+
+  <SupportUrl DefaultValue="https://example.com"/>
+
+  <Hosts>
+    <Host Name="Document"/>
+  </Hosts>
+
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="WordApi"/>
+    </Sets>
+  </Requirements>
+
+  <DefaultSettings>
+    <!-- 🔴 THIS LINE IS CRITICAL -->
+    <SourceLocation DefaultValue="https://127.0.0.1:3000/index.html?v=20251226_1"/>
+  </DefaultSettings>
+
+  <Permissions>ReadWriteDocument</Permissions>
+
+  <VersionOverrides
+    xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+    xsi:type="VersionOverridesV1_0">
+
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <ExtensionPoint xsi:type="TaskPane">
+            <!-- 🔴 MUST MATCH SourceLocation ABOVE -->
+            <SourceLocation DefaultValue="https://127.0.0.1:3000/index.html?v=20251226_1"/>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+
+    <Resources>
+      <bt:Images>
+        <bt:Image id="icon-32" DefaultValue="https://127.0.0.1:3000/assets/icon-32.png"/>
+        <bt:Image id="icon-64" DefaultValue="https://127.0.0.1:3000/assets/icon-64.png"/>
+      </bt:Images>
+
+      <bt:Urls>
+        <!-- 🔴 MUST MATCH EXACTLY -->
+        <bt:Url id="Taskpane.Url" DefaultValue="https://127.0.0.1:3000/index.html"/>
+      </bt:Urls>
+
+      <bt:ShortStrings>
+        <bt:String id="TaskpaneButton.Label" DefaultValue="Doco Challenge"/>
+      </bt:ShortStrings>
+
+      <bt:LongStrings>
+        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Open the Doco Challenge task pane"/>
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>

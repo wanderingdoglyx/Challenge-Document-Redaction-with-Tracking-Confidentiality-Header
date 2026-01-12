@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doco Task Pane Add-in</title>
+
+  <!-- Office JavaScript API -->
+  <script type="text/javascript" src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+
+  <!-- Independent CSS -->
+  <link rel="stylesheet" href="taskpane.css" />
+</head>
+
+<body>
+  <main id="app-body">
+    <h1>Doco Challenge</h1>
+
+    <div class="card">
+      <label class="row">
+        <input id="show-report" type="checkbox" />
+        <span>Show redaction report (counts only)</span>
+      </label>
+
+      <div class="row">
+        <button id="btn-redact">Redact document</button>
+        <button id="btn-clear">Clear status</button>
+      </div>
+
+      <div id="status" class="status" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <script type="text/javascript" src="taskpane.js"></script>
+</body>
+</html>

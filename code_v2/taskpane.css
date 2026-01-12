@@ -1,0 +1,45 @@
+body {
+    font-family: "Segoe UI", "Segoe UI Web (West European)", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 10px;
+  }
+  
+  .card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    background: #f9fafb;
+  }
+  
+  .row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 10px 0;
+  }
+  
+  button {
+    border: 1px solid #e5e7eb;
+    background: white;
+    border-radius: 8px;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  button:hover {
+    background: #f3f4f6;
+  }
+  
+  .status {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px dashed #e5e7eb;
+    border-radius: 8px;
+    white-space: pre-wrap;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+  

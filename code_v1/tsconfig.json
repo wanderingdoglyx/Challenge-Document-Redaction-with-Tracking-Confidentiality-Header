@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target":  "es2015",
+    "module": "commonjs",
+    "sourceMap": true,
+    "strict": true,
+    "lib": ["dom", "es2015"],
+    "typeRoots": ["node_modules/@types"]
+  },
+  "include": ["*.ts"],
+  "exclude": ["node_modules"]
+}

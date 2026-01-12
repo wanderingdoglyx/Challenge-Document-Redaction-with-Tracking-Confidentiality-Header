@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "module": "none",
+    "outFile": "taskpane.js",
+    "sourceMap": true,
+    "strict": true,
+    "lib": ["dom", "es2015"],
+    "types": ["office-js"]
+  },
+  "include": ["taskpane.ts"],
+  "exclude": ["node_modules"]
+}
